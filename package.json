@@ -1,0 +1,14 @@
+{
+  "name": "chatflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A full-stack real-time chat application",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:client": "npm run dev --workspace=client",
+    "dev:server": "npm run dev --workspace=server"
+  }
+}
